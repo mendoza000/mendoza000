@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" role="img" aria-label="Menu+">
+ <defs><linearGradient id="base" x2="1" y2="1"><stop stop-color="#152019"/><stop offset="1" stop-color="#0a0f0c"/></linearGradient><radialGradient id="glow"><stop stop-color="#f3b16a" stop-opacity=".24"/><stop offset="1" stop-color="#f3b16a" stop-opacity="0"/></radialGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#97af93" opacity=".16" fill="none"/></pattern><clipPath id="c"><rect width="600" height="210" rx="10"/></clipPath></defs>
+ <g clip-path="url(#c)"><rect width="600" height="210" fill="url(#base)"/><rect width="600" height="210" fill="url(#grid)"/><ellipse cx="300" cy="105" rx="230" ry="180" fill="url(#glow)"/>
+ <g stroke="#f3b16a" fill="none" stroke-width="1.4" opacity=".6"><path d="M17 39V17H39M561 17H583V39M17 171V193H39M561 193H583V171"/><path d="M17 105H60M540 105H583" stroke-dasharray="4 5"/></g>
+ 
+<rect x="185" y="22" width="116" height="170" rx="12" fill="#102019" stroke="#d0b287" stroke-width="2.2"/>
+<rect x="196" y="34" width="94" height="146" rx="5" fill="#26382c"/><rect x="223" y="28" width="39" height="4" rx="2" fill="#81967a"/>
+<circle cx="243" cy="76" r="30" fill="#b67542" stroke="#f6cc92" stroke-width="1.8"/><circle cx="243" cy="76" r="22" fill="#dfae6d"/><path d="M224 78q18-29 38-5-1 16-20 20-12-2-18-15Z" fill="#6b8a54"/><circle cx="251" cy="68" r="5" fill="#e08252"/><path d="M205 119h56M205 132h73M205 144h43" stroke="#d7d5b4" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="204" y="157" width="78" height="13" rx="3" fill="#d8a267"/>
+<circle cx="360" cy="104" r="56" fill="#213429" stroke="#bcaa83" stroke-width="1.5"/>
+<circle cx="360" cy="104" r="42" fill="none" stroke="#8e967b" stroke-width="2"/>
+<path d="M337 104h46M360 81v46" fill="none" stroke="#f4be7c" stroke-width="7" stroke-linecap="round"/>
+<g stroke="#d4b784" fill="none" stroke-width="2.3" stroke-linecap="round">
+<path d="M425 77v52M418 77v18q7 8 14 0V77M443 129V77q10 7 10 23h-10"/></g>
+<path d="M136 109h29M466 109h40" stroke="#e4b375" stroke-width="1.5" stroke-dasharray="4 6" opacity=".6"/>
+
+ <rect x="1" y="1" width="598" height="208" rx="9" fill="none" stroke="#46634b"/></g></svg>

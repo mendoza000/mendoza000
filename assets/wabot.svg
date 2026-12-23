@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" role="img" aria-label="Wabot">
+<defs><linearGradient id="base" x2="1" y2="1"><stop stop-color="#152019"/><stop offset="1" stop-color="#0a0f0c"/></linearGradient><radialGradient id="glow"><stop stop-color="#bdf66b" stop-opacity=".24"/><stop offset="1" stop-color="#bdf66b" stop-opacity="0"/></radialGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#97af93" opacity=".16" fill="none"/></pattern><clipPath id="c"><rect width="600" height="210" rx="10"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="600" height="210" fill="url(#base)"/><rect width="600" height="210" fill="url(#grid)"/><ellipse cx="300" cy="105" rx="230" ry="180" fill="url(#glow)"/>
+<g stroke="#bdf66b" fill="none" stroke-width="1.4" opacity=".6"><path d="M17 39V17H39M561 17H583V39M17 171V193H39M561 193H583V171"/><path d="M17 105H60M540 105H583" stroke-dasharray="4 5"/></g>
+
+<g fill="none" stroke="#89a77c" stroke-width="2" opacity=".65"><path d="M164 53H115V100H83M432 160h47v-51h37"/><circle cx="83" cy="100" r="4"/><circle cx="516" cy="109" r="4"/></g>
+<rect x="161" y="33" width="272" height="144" rx="9" fill="#0b100d" stroke="#91ac81" stroke-width="2.5"/>
+<path d="M161 55H433" stroke="#3b5141" stroke-width="1.5"/>
+<g fill="#72916c"><circle cx="174" cy="44" r="3"/><circle cx="185" cy="44" r="3"/><circle cx="196" cy="44" r="3"/></g>
+<path d="M180 76l9 8-9 8M199 84h42M180 107l9 8-9 8M199 115h76M180 138l9 8-9 8M199 146h45" fill="none" stroke="#bdf66b" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M330 66h133a8 8 0 0 1 8 8v29a8 8 0 0 1-8 8h-95l-21 15v-15h-17a8 8 0 0 1-8-8V74a8 8 0 0 1 8-8Z" fill="#526e42" stroke="#d4fa9a" stroke-width="2"/>
+<path d="M346 86h85M346 96h54" stroke="#eff7d5" stroke-width="3" stroke-linecap="round"/>
+<path d="M310 133h105a7 7 0 0 1 7 7v19a7 7 0 0 1-7 7h-14v12l-15-12h-76a7 7 0 0 1-7-7v-19a7 7 0 0 1 7-7Z" fill="#22382b" stroke="#a3c68e" stroke-width="1.5"/><path d="M319 149h62" stroke="#bdf66b" stroke-width="2.4" stroke-linecap="round"/>
+
+<rect x="1" y="1" width="598" height="208" rx="9" fill="none" stroke="#46634b"/></g></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" role="img" aria-label="ALIA Bienestar">
+ <defs><linearGradient id="base" x2="1" y2="1"><stop stop-color="#152019"/><stop offset="1" stop-color="#0a0f0c"/></linearGradient><radialGradient id="glow"><stop stop-color="#c4b8ed" stop-opacity=".24"/><stop offset="1" stop-color="#c4b8ed" stop-opacity="0"/></radialGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#97af93" opacity=".16" fill="none"/></pattern><clipPath id="c"><rect width="600" height="210" rx="10"/></clipPath></defs>
+ <g clip-path="url(#c)"><rect width="600" height="210" fill="url(#base)"/><rect width="600" height="210" fill="url(#grid)"/><ellipse cx="300" cy="105" rx="230" ry="180" fill="url(#glow)"/>
+ <g stroke="#c4b8ed" fill="none" stroke-width="1.4" opacity=".6"><path d="M17 39V17H39M561 17H583V39M17 171V193H39M561 193H583V171"/><path d="M17 105H60M540 105H583" stroke-dasharray="4 5"/></g>
+ 
+<g fill="none" stroke="#b8b2cc" opacity=".35"><ellipse cx="295" cy="109" rx="176" ry="62"/><circle cx="296" cy="105" r="84"/><path d="M135 109h-31M471 109h31"/></g>
+<rect x="184" y="32" width="232" height="146" rx="10" fill="#1c2625" stroke="#928aac" stroke-width="2"/>
+<path d="M184 58h232" stroke="#625e76" stroke-width="1.5"/>
+<path d="M207 32v-9M391 32v-9" stroke="#d4c8f1" stroke-width="5" stroke-linecap="round"/>
+<g fill="#9083b1" opacity=".6"><rect x="203" y="75" width="23" height="11" rx="3"/><rect x="236" y="75" width="23" height="11" rx="3"/><rect x="269" y="75" width="23" height="11" rx="3"/><rect x="302" y="75" width="23" height="11" rx="3"/><rect x="335" y="75" width="23" height="11" rx="3"/><rect x="368" y="75" width="23" height="11" rx="3"/></g>
+<path d="M293 104C272 78 234 94 241 123C245 140 275 152 300 168C324 152 355 140 359 123C367 94 328 78 307 104L300 113Z" fill="#b49fdf" stroke="#e2d7ff" stroke-width="2" stroke-linejoin="round"/>
+<path d="M257 126h20l10-14 14 25 14-21 7 10h19" stroke="#3c3555" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="401" cy="161" r="25" fill="#345d45" stroke="#c4e1af" stroke-width="2"/><path d="m390 160 8 7 14-16" fill="none" stroke="#dbffd0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+ <rect x="1" y="1" width="598" height="208" rx="9" fill="none" stroke="#46634b"/></g></svg>
