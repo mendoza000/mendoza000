@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" role="img" aria-label="Whalee Coding">
+<defs><linearGradient id="base" x2="1" y2="1"><stop stop-color="#152019"/><stop offset="1" stop-color="#0a0f0c"/></linearGradient><radialGradient id="glow"><stop stop-color="#f4a55b" stop-opacity=".24"/><stop offset="1" stop-color="#f4a55b" stop-opacity="0"/></radialGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#97af93" opacity=".16" fill="none"/></pattern><clipPath id="c"><rect width="600" height="210" rx="10"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="600" height="210" fill="url(#base)"/><rect width="600" height="210" fill="url(#grid)"/><ellipse cx="300" cy="105" rx="230" ry="180" fill="url(#glow)"/>
+<g stroke="#f4a55b" fill="none" stroke-width="1.4" opacity=".6"><path d="M17 39V17H39M561 17H583V39M17 171V193H39M561 193H583V171"/><path d="M17 105H60M540 105H583" stroke-dasharray="4 5"/></g>
+
+<g fill="none" stroke="#a2b5a4" opacity=".35"><ellipse cx="300" cy="106" rx="182" ry="65"/><ellipse cx="300" cy="112" rx="150" ry="53"/><ellipse cx="300" cy="118" rx="111" ry="34"/><circle cx="300" cy="102" r="91"/></g>
+<path d="M300 160C307 130 321 116 350 100C392 77 412 42 407 29C368 44 342 55 300 87C257 55 232 44 193 29C188 42 208 77 250 100C279 116 293 130 300 160Z" fill="#c36b34" stroke="#ffd092" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M300 87C270 71 233 52 193 29C206 66 250 89 276 116L300 160C299 124 308 108 329 91C355 71 388 47 407 29C364 45 337 60 300 87Z" fill="#f4a55b"/>
+<path d="M114 156Q211 143 300 166T486 156M137 176Q211 166 300 183T463 176" fill="none" stroke="#afc6a6" stroke-width="1.6" opacity=".45"/>
+
+<rect x="1" y="1" width="598" height="208" rx="9" fill="none" stroke="#46634b"/></g></svg>
